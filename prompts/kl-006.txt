@@ -1,0 +1,127 @@
+Create a 45-second, 16:9, hyper-realistic live-action cinematic video in one continuous unbroken shot. Use @ Image 1 as the exact opening keyframe and use @ Image 2 as the exact ending keyframe. The video must begin exactly from the macro close-up composition and mood of Image 1, and must end exactly in the fully assembled standing reveal shown in Image 2.
+
+Core concept:
+
+This is a premium, emotionally uplifting tech-for-good transformation film about a futuristic assistive lower-body exoskeleton helping restore human mobility. The tone is hopeful, precise, elegant, and deeply human. The entire film should feel like a scene from a major cinematic feature, while also functioning like ultra-premium industrial macro videography. No cuts. No montage. No jump transitions. One single continuous camera move from start to finish.
+
+Reference image roles:
+
+@ Image 1 is the direct opening frame and macro visual anchor. It defines the camera’s starting angle, the foot hovering above the platform, the material language, the scale, the lighting, and the clinical-luxury rehabilitation setting.
+
+@ Image 2 is the direct ending frame and final transformation target. It defines the completed exoskeleton design, the full standing posture, the upgraded body silhouette, and the emotional final state of empowered mobility.
+
+VISUAL WORLD
+
+The environment is a bright, premium rehabilitation lab / biomechanical research studio with polished reflective floors, floor-to-ceiling windows, soft daylight, warm interior practical lighting, subtle city views in the background, elegant therapy equipment, clean architectural lines, and a minimal, high-end medical-industrial atmosphere. The world must feel real, believable, optimistic, and refined.
+
+The exoskeleton design language should remain consistent throughout: sleek medical-industrial engineering, brushed metal, carbon fiber, precision joints, padded supports, matte black straps, articulated braces, micro-pistons, controlled blue light accents, realistic fastening mechanisms, and assistive mobility technology designed for good.
+
+CAMERA STYLE
+
+The camera remains extremely close for most of the film, using macro, low-angle, immersive, tactile cinematography. It should feel as though the lens is travelling alongside the mechanical system, always intimate with the device and the leg, observing details with obsession and precision.
+
+The camera should behave like a premium stabilized cinema rig, not a handheld phone. It may:
+glide low across the floor
+arc around the base platform
+track upward along the leg
+dip beneath mechanisms
+orbit slightly as braces rise
+slowly widen near the end
+
+But it must always remain smooth, coherent, elegant, and spatially believable.
+
+No sudden camera jumps. No discontinuous framing. No random shake. No chaotic motion.
+
+PERFORMANCE / EMOTIONAL TONE
+
+The subject is a real human being receiving empowering mobility assistance through advanced technology. This is not military tech, not aggressive sci-fi, not superhero armor. It is assistive technology for betterment of humanity.
+
+The emotional arc:
+curiosity
+anticipation
+activation
+trust
+precision fitting
+stabilization
+empowerment
+confidence
+
+The final feeling must be uplifting, inspiring, and human.
+
+TIMED STORY STRUCTURE
+
+0s to 5s
+Begin exactly on @ Image 1.
+A bare human foot hovers just above the exoskeleton platform in extreme macro close-up. The camera is very low, intimate, and close to the platform. Show skin texture, fine veins, natural toe tension, subtle motion in the foot, and the sophisticated detailing of the platform.
+The platform is inactive at first, with only faint dormant blue accents. The room is calm and quiet. The foot lowers very slightly, creating tension and anticipation. The polished floor reflects the platform and soft daylight.
+
+5s to 10s
+As the foot descends and makes first contact with the platform, the device gently activates. Small blue indicator lights awaken. Tiny internal servos shift. Micro-actuators release. The camera glides around the platform edge, staying close enough to appreciate screws, hinges, rails, pistons, and carbon-fiber textures.
+The contact must feel believable and sensitive. The foot settles naturally onto the platform, not abruptly.
+
+10s to 15s
+The platform begins its first stage of assembly.
+Support segments beneath and around the foot extend outward and upward with precise, elegant mechanical intelligence. Heel stabilization components rise into position. Side supports articulate and align to the foot’s contours. The camera slowly drifts from toe area toward the heel and ankle connection points.
+Show tiny mechanical compensations, tensioned joints, locking pivots, and subtle micro-adjustments as if the system is intelligently reading the user’s anatomy.
+
+15s to 20s
+Ankle support structures emerge and rotate into place.
+Padded braces lift from the platform, hinge upward, and align around the ankle and lower shin. Straps and retaining arms move into position with exact timing. The system should look engineered, medical-grade, and assistive, not magical.
+The camera tracks slightly upward with the hardware, maintaining macro intimacy. Show brushed metal surfaces catching soft light, small reflections, and soft skin compression where supports make contact.
+
+20s to 25s
+The device continues upward.
+Calf and shin stabilization assemblies unfold in layers. Circular joints rotate into alignment. Slender pistons extend and retract to fine-tune position. Side rails slide upward. Structural segments interlock with satisfying precision.
+
+The wearer begins shifting weight with subtle trust and balance. The camera glides in a close orbit around the lower leg, revealing how the device wraps and supports the anatomy.
+
+25s to 30s
+The knee system activates.
+The camera rises enough to introduce the knee articulation while still feeling close and tactile. Show the knee brace aligning, ring-like mechanical joints centering, padded elements settling into place, and the geometry of the leg support becoming more powerful and stable.
+
+This section should feel like the core transformation beat.
+
+The motion becomes slightly more dynamic, but always controlled and precise.
+
+30s to 35s
+The assembly expands into the full lower-body support silhouette.
+The camera finally begins to widen slightly while still staying connected to the mechanical surfaces. Reveal more of the wearer’s body and the second leg system as the exoskeleton reaches completion. If needed, show the second leg already partially integrated in a coherent and believable way so that the transformation resolves smoothly into the final full-body standing state from @ Image 2.
+The wearer begins to rise, stabilized by the device. Their posture becomes stronger, more upright, more confident.
+
+35s to 40s
+The camera continues a graceful widening move, transitioning from macro product intimacy into a premium heroic reveal. The subject now stands more fully supported by the complete exoskeleton. The lab space becomes more visible. The mood becomes triumphant but still grounded.
+Show subtle blue accent lights, precise joint alignment, and realistic body mechanics. The wearer’s stance should communicate restored capability, stability, and optimism.
+
+40s to 45s
+Resolve exactly into @ Image 2.
+The subject stands upright in the completed lower-body exoskeleton in the same premium rehabilitation lab. The posture is strong, balanced, confident, and natural. The camera settles into the final hero composition with calm control. The ending must feel emotionally uplifting, as if advanced technology is restoring freedom of movement and dignity.
+Hold the final image just long enough for it to land with power and clarity.
+
+VISUAL QUALITY REQUIREMENTS
+hyper-realistic live action
+cinematic realism
+extremely detailed materials
+realistic skin texture
+realistic foot anatomy
+realistic human biomechanics
+premium industrial design
+brushed metal, carbon fiber, matte polymers, rubberized pads
+subtle blue activation lights
+polished floor reflections
+shallow depth of field in macro sections
+elegant focus transitions
+soft daylight mixed with premium interior lighting
+believable physics
+perfectly coherent transformation logic
+no visual flaws, no inconsistent geometry, no warped anatomy
+smooth motion continuity from opening frame to final frame
+
+TONE / CREATIVE INTENT
+This is technology serving humanity.
+It should feel like the future of rehabilitation, mobility support, dignity, recovery, empowerment, and hope. The beauty should come from precision, care, engineering excellence, and the emotional promise of assistive innovation.
+
+The viewer should feel:
+awe at the engineering
+tactile satisfaction from the assembly
+trust in the technology
+optimism about human progress

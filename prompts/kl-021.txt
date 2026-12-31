@@ -1,0 +1,30 @@
+[WORLD]
+Found footage. A real 16mm documentary camera recovered from the fields outside Salem, Massachusetts: heavy grain, scratches, dust, flicker, light leaks, washed-out teal dusk turning to night, autofocus and exposure hunting, the zoom lens breathing. Operated by a terrified amateur filmmaker in a tall, wet, rust-coloured meadow with low smoke drifting across it and a dark tree line beyond. One continuous take, no cuts: the camera keeps running the whole time, shaking, whipping, dropping. Real-time motion, no slow motion. Everything is already moving in the very first second.
+[CAST + PROPS - LOCKED]
+- The witch: an emaciated old woman with a long hooked nose and pointed chin, grey-green skin, long wild dark-grey hair, a ragged black layered cloak torn into strips, riding a long wooden broom with a bundle of twigs at the back. She is the only witch.
+- The operator: never seen except his hand and his sneakers once; he breathes and whispers behind the camera.
+- His friend: a young woman in a dark parka and a beanie, carrying a small flashlight. She is the only other person.
+- In the meadow: tall wet grass and weeds, small low fires smouldering in the grass, drifting smoke, and later a circle of small stacked stones and a few stick figures tied from twigs, hanging from the dead weeds.
+[SHOT LIST]
+One continuous take, no cuts. 17 beats.
+Beat 1 (0-2s) long telephoto, exactly the opening composition: the witch flies low over the meadow from right to left on her broom, cloak strips whipping, hair streaming. The image shakes in the operator's hands.
+Beat 2 (2-4s) he tries to follow her with the zoom; she slides out of frame left, the camera overshoots, focus hunts, the grass in the foreground blurs across the lens.
+Beat 3 (4-6s) he finds her again, smaller, disappearing into the bank of smoke near the tree line. Gone. The camera holds on the empty smoke, trembling.
+Beat 4 (6-8s) he zooms out fast: the frame snaps wide and reveals that he is crouching in the tall wet grass; the friend crouches next to him, face white, flashlight off.
+Beat 5 (8-11s) the camera turns to her face in close-up, too close, out of focus then sharp. She is shaking her head. FRIEND (whispering, American English): "We need to go. Now."
+Beat 6 (11-14s) they stand up and start to walk away fast through the grass, the camera swinging at hip height, grass slapping the lens, smoke drifting across; the dusk light is almost gone.
+Beat 7 (14-16s) she switches on the flashlight: a small cold beam swinging over the weeds ahead. The camera follows the beam.
+Beat 8 (16-19s) the beam stops on a circle of small stacked stones in the grass. Inside the circle, a small fire smoulders. They both stop. The camera creeps closer, breathing loud.
+Beat 9 (19-22s) the beam rises slowly: a few stick figures made of tied twigs hang from the dead weeds all around them, turning gently in the wind. Dozens of them. The camera pans across them, shaking.
+Beat 10 (22-24s) a crack of twigs somewhere behind them. The camera whips around: darkness, smoke, the tree line. Nothing. Grain crawling in the black.
+Beat 11 (24-26s) the camera whips back to the friend: she is not there. Only her flashlight, lying on the ground, its beam pointing into the grass.
+Beat 12 (26-28s) the operator grabs the flashlight; his hand enters frame shaking. OPERATOR (whispering, cracking): "Hey... hey, where are you?" The beam sweeps the grass.
+Beat 13 (28-31s) in the beam, far off, low over the meadow, the witch glides silently out of the smoke straight toward the camera on her broom, her face lit grey-green by the flashlight, mouth open.
+Beat 14 (31-34s) the operator screams and runs. The camera swings wildly at his side: grass, black sky, his sneakers, the flashlight beam jerking, smoke, the fires flashing past. Everything blurs.
+Beat 15 (34-37s) a shadow passes right over him, low, with a whoosh of cloth and twigs; the camera tips up for one frame and catches the underside of the cloak and the broom bristles passing overhead.
+Beat 16 (37-41s) he falls. The camera hits the ground and lands sideways in the wet grass, still running, the flashlight rolling away; his breathing stops. The tilted frame shows grass, smoke, a small fire in the distance.
+Beat 17 (41-45s) almost still, sideways on the ground: through the grass, in the far smoke, the silhouette of the witch hovers in the air on her broom, motionless, facing the camera. The film flickers, burns white at the edges, and the image keeps rolling.
+[AUDIO]
+Only diegetic sound recorded by the camera's microphone: wind hissing through the grass, the whoosh of the broom passing at 1s, the operator's ragged breathing close to the mic, the friend whispering at 9s, grass slapping the lens, the flashlight click at 14s, crackling of the small fire at 17s, twigs creaking on the stick figures at 20s, a sharp twig crack at 22s, the operator's shaky whisper at 27s, a dry rasping cackle carried on the wind at 29s, the operator screaming and running from 31s, a heavy whoosh of cloth overhead at 35s, a thud and wet grass at 38s, then only wind, the projector-like hum of the film running, and a faint distant whisper. No on-screen text, no subtitles.
+[CONSISTENCY]
+Same witch, same broom and cloak every time she appears; same friend in the dark parka and beanie. Real grass, real smoke, real fire, natural motion blur from the panicking camera. Real-time motion, no slow motion. Photoreal found 16mm footage, no CGI sheen, no clean cinematic camera, no logos.

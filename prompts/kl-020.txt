@@ -1,0 +1,41 @@
+FORMAT: timed multishot, 45 seconds, 13 shots, hard cuts only at the listed times, real-time speed. Shot 1 opens exactly on the start frame. The start frame controls the character designs, the train, the landscape, the palette and the drawing style.
+
+A 2D anime duel that tears a moving desert train apart: THE COURIER, with two curved blades, against THE BRAWLER, with heavy golden gauntlets. The fight starts at once and every exchange breaks something bigger, until the train itself is blown into the air.
+
+STYLE (identical in every shot)
+Hand-drawn 2D cel anime matching the start frame: thin clean ink outlines, flat colour blocks with one flat shadow tone, gouache-painted backgrounds with dry-brush strokes, fine paper grain. Limited palette: golden yellow sand and dust, violet sky with lilac clouds, rust-orange train with dark blue shadows, ink black. High-energy action animation: smear frames and speed lines on every fast move, and every heavy hit lands on a one- or two-frame impact frame in flat gold and black with the fighters as pure silhouettes.
+
+CHARACTERS (identical in every shot)
+- THE COURIER: the tall man from the start frame, long black hair, dark wrap vest, wide black trousers, a long tattered black scarf whose ends trail like ribbons of ink, a short curved gold-edged blade in each hand. His slashes leave long black ink streaks in the air and cut clean lines through metal.
+- THE BRAWLER: the woman from the start frame, violet hair with a long braid, striped golden chest armour, huge golden gauntlets, wide off-white trousers. Her punches fire rings of golden dust and shockwaves that tear up whatever they hit.
+- Exactly these two fighters. The train is an empty freight train with nobody else aboard.
+
+WORLD AND CONTINUITY
+A long rust-orange freight train runs through golden dunes toward a ruined stone viaduct on the horizon, the locomotive at the far front. Damage accumulates and stays: torn roof panels stay torn, lost carriages stay lost, the train gets shorter and more broken in every shot, and the dust cloud around it grows until it fills half the sky. THE COURIER stays on screen-left and THE BRAWLER on screen-right until Shot 12.
+
+DESTRUCTION PHYSICS
+Every heavy blow follows three steps: a short wind-up, an impact frame, then the consequence. Metal roof panels peel up and fly like playing cards. Carriages buckle, jump the rails, roll and burst open in the sand. Golden dust and sand erupt in big rounded clouds with sharp graphic edges, and each shockwave is a visible expanding ring that flattens the dust around it. Debris always keeps flying in the direction of the hit.
+
+CAMERA
+Close shots are handheld right beside the fighters, knocked sideways by every impact. Wide shots race alongside or ahead of the train, with debris and dust flying past the lens. One camera move per shot.
+
+SHOT TIMELINE
+- Shot 1 (0–3 s) | OPENS ON START FRAME | Low over-the-shoulder behind THE COURIER, fast push-in: far down the roof THE BRAWLER raises both gauntlets and slams them into the carriage roof. A shockwave rips along the roof toward the camera, metal panels flipping up one after another in a line.
+- Shot 2 (3–6 s) | HARD CUT | Low side tracking shot racing along the roof: THE COURIER sprints straight into the wave, leaps over the flying panels, cuts one in half in mid-air, and lands running, his scarf streaming ink behind him.
+- Shot 3 (6–10 s) | HARD CUT | Handheld medium two-shot: they collide on a gold-and-black impact frame, and a shockwave ring blows the dust off the whole roof. Then a rapid exchange of seven strikes, blades ringing off gauntlets, each one a smear frame with a burst of sparks, each one jolting the camera.
+- Shot 4 (10–13 s) | HARD CUT | Low angle from roof level, whip pan left: THE BRAWLER lands a straight punch on THE COURIER's crossed blades. He is launched backward and skids the full length of the carriage on his feet, both blades dragging through the roof and carving two long glowing trenches in a shower of sparks.
+- Shot 5 (13–17 s) | HARD CUT | Wide side view tracking with the train: THE BRAWLER leaps high against the violet sky and comes down with both fists. THE COURIER rolls aside. The blow punches through the roof, the whole carriage folds in the middle, its wheels jump the rails and it drags sideways, throwing up a towering wall of golden sand.
+- Shot 6 (17–20 s) | HARD CUT | Extreme wide from the dunes, panning with the train: the folded carriage jackknifes, the coupling snaps, and the rear carriages tumble and roll through the sand, bursting open in a huge rolling dust cloud. Two small figures leap forward onto the next carriage just ahead of the wreck.
+- Shot 7 (20–24 s) | HARD CUT | Handheld medium shot, half-orbit: THE COURIER's scarf spreads wide into ink ribbons and he blurs into four dashing streaks, slashing from every side. THE BRAWLER blocks each one in a burst of sparks. The missed slashes cut the carriage beneath them into diagonal slices, and the slices slide apart and fall away onto the tracks.
+- Shot 8 (24–28 s) | HARD CUT | Wide low angle from the foot of the viaduct, looking up, locked off: the shortened train thunders onto the ruined stone viaduct. A missed punch from THE BRAWLER fires a shockwave down into the stonework. A pillar cracks, and the arches begin to collapse one after another behind the train, chasing it in a rolling avalanche of stone and dust.
+- Shot 9 (28–32 s) | HARD CUT | Tracking shot flying backward just ahead of the two fighters: they run forward along the roofs toward the locomotive, still trading blows on the run, while behind them the last carriages drop off the collapsing viaduct one by one into the dust.
+- Shot 10 (32–36 s) | HARD CUT | Low-angle wide two-shot on top of the locomotive, slow push-in: both stop and wind up. Golden dust spirals into THE BRAWLER's drawn-back gauntlet; THE COURIER crosses his blades and his scarf fans out in long black ribbons. They charge and meet directly above the boiler on a held gold-and-black impact frame.
+- Shot 11 (36–40 s) | HARD CUT | Extreme wide view of the viaduct and dunes, locked off: the locomotive detonates in an enormous gold-and-black blast. A shockwave ring races out across the desert, the last arches shatter, and the remaining carriages are flung high into the air, spinning end over end against the violet sky.
+- Shot 12 (40–43 s) | HARD CUT | Handheld shot falling with them in mid-air: the two fighters drop through the sky among the tumbling carriages and flying wheels, still fighting. THE COURIER kicks off a spinning carriage, THE BRAWLER punches a falling one in half, and they cross once more in a last spark.
+- Shot 13 (43–45 s) | HARD CUT | Low-angle wide shot on the sand, locked off: both land in deep crouches a few steps apart. Behind them the carriages crash down one after another into a rising wall of golden dust. They stand, face each other, and grin.
+
+PACING
+No slow opening: the first shockwave hits in the first two seconds. Each shot is bigger and louder than the one before. One held beat on the impact frame above the boiler, then the explosion, then two fast shots to the landing.
+
+AUDIO
+Only these sounds: gauntlets slamming into metal, roof panels tearing loose, blades ringing off gauntlets, sharp whooshes, wheels screeching off the rails, carriages rolling and bursting open, stone arches collapsing, a split second of silence on the impact frame above the boiler, then one enormous explosion and its rolling echo, wreckage crashing into sand, short wordless effort shouts. No background music, no subtitles, no spoken words.

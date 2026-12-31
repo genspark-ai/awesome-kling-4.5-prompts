@@ -1,0 +1,51 @@
+Create a 45-second cinematic action video in 1920×1080 in the style of a modern Korean action film: a slow, tense build-up followed by a sudden explosion of fast, readable action, with strong contrast between slow motion and real speed. Soft overcast daylight, muted cool color grade, fine film grain. Realistic sound, no music.
+The small story:
+ is sitting alone at an outdoor café terrace. A rude man sits down next to her uninvited and keeps harassing her step by step: he talks at her, snatches her phone, laughs at her, pours her iced coffee over her, and finally swings his hand to slap her face. Through all of this she does nothing: she does not touch him, does not move her hands toward him, and only looks at him coldly. Only when his slap comes does she defend herself. His two friends then rush her, and she takes down all three.
+The woman:
+, a Japanese woman in her mid-20s. Keep her face exactly as defined by the reference subject: straight shoulder-length black hair with see-through bangs, dark brown eyes, soft pink lips. Outfit: a tight white cropped T-shirt that shows her midriff, black high-waisted slim straight-leg trousers, and white low-top sneakers. Keep her face, hair, outfit and proportions identical in every shot. She is a trained fighter: calm, precise, never screaming.
+The men:
+The leader: tall, early 30s, styled short brown hair, loud floral open-collar shirt, gold chain, sunglasses on his head.
+Friend A: stocky, black hoodie and black cap.
+Friend B: lean, white T-shirt and light blue denim jacket.
+Each man keeps his own clothes in every shot.
+The place:
+An outdoor café terrace on a paved plaza in a modern Japanese city: small round white metal tables, white folding chairs, large cream parasols, terracotta pots with olive trees, and the café's tall glass storefront behind. A few other customers at distant tables. Soft overcast afternoon light.
+Rules (very important):
+- Until 0:10 she never touches the man and never reaches toward him. Her hands stay on her phone or resting in her lap. Only the man acts.
+- In every fight shot, the attacker and  are both fully visible in the same frame at the moment of contact, filmed from the side.
+- Every flying body is preceded on screen by the strike that causes it and flies in the direction of the force.
+- Only simple, clear moves: wrist catch, palm strike, front kick, roundhouse kick. No throws, no grappling, no weapons.
+- No shot of her turning around or looking back over her shoulder. No shots of her walking.
+- Camera at chest height or above; her head is always in frame.
+- Objects are solid and break only once.
+Pacing:
+0:00–0:10 is slow and tense (long takes, slow push-ins, quiet). 0:10–0:20 is fast and explosive (short shots, real speed), with slow motion ONLY at the exact moments of impact, then a hard snap back to real speed as bodies fly. 0:20–0:25 is completely still.
+Shot list (follow the timing closely):
+0:00–0:03 — Wide, static, eye level.
+She sits alone at a table on the right, looking at her phone, an iced coffee in front of her. At a table on the left, three men laugh and point at her. The leader drags a chair over and sits down right next to her, uninvited, putting his arm on the back of her chair.
+0:03–0:06 — Medium two-shot from the front, both faces visible.
+He leans in close and talks into her ear with a sleazy grin. She keeps looking at her phone and shifts slightly away from him. He snatches the phone out of her hands and holds it up high, laughing. She does not reach for it; she just turns her head and looks at him with a calm, cold face, her hands resting in her lap.
+0:06–0:08 — Medium two-shot, same angle.
+Still laughing, he picks up her iced coffee and slowly pours it over her shoulder and T-shirt. Coffee runs down her white T-shirt and drips onto the table. His friends howl with laughter in the background. She stays perfectly still.
+0:08–0:10 — Close-up of her face, very slow push-in, total silence except a drip of coffee.
+Her eyes slowly lift to him, cold and steady. Off-screen he shouts and we see his open hand swinging toward her face from the edge of the frame.
+0:10–0:12 — SLOW MOTION (about 20% speed), medium two-shot in strict side profile, both fully visible.
+His slap is a few centimeters from her face when her hand snaps up and catches his wrist. Without letting go, she stands and drives her other palm flat into the center of his chest. Hold on the moment of contact: his shirt ripples outward, his hair blows back, his eyes go wide.
+0:12–0:13 — Real speed, wider side angle.
+Snap to full speed: the leader is launched backward through the air, over a table, and crashes into a large parasol, which collapses on top of him.
+0:13–0:15 — Real speed, medium-wide handheld from the side, both fully visible.
+Friend A in the black hoodie charges from the left with a punch. She slips it and drives a straight front kick into his stomach; her foot clearly touches his hoodie. He is blasted backward through a white table, which collapses flat.
+0:15–0:17 — Medium-wide from the side, both fully visible.
+Friend B in the denim jacket runs at her from the right. She spins into a high roundhouse kick. SLOW MOTION at the instant her shin meets his shoulder, then snap to real speed: he flies sideways into a row of terracotta pots, which shatter in a burst of soil and dust.
+0:17–0:20 — Wide two-shot in strict side profile, eye level; she is on the left facing right, the café glass storefront on the far right; both fully visible.
+The leader bursts out from under the parasol and charges at her with a shout. She plants her feet and lifts a powerful front kick; her sole lands on his chest. SLOW MOTION at the contact as he lifts off the ground, then snap to real speed: he slams into the glass storefront, which cracks into one large spiderweb and stays in its frame, and he slides down to the ground.
+0:20–0:23 — Wide, static, eye level. Stillness.
+Dust drifts in the air. The three men lie groaning among broken tables, the fallen parasol and shattered pots. She stands in the center, coffee stain still on her T-shirt, and calmly picks her phone up from the ground. Distant customers stare, frozen.
+0:23–0:25 — Close-up of her face, slow push-in.
+Loose strands of hair across her eyes, a trace of coffee on her cheek. She looks straight into the camera with a cold, calm stare. Hold until the end.
+Sound:
+Café ambience, the men's mocking laughter, the leader's sleazy muttering, coffee splashing and dripping. Near silence during the close-up. His shout and the whoosh of the slap. In slow motion, a deep muffled rumble; at each snap to real speed, a sharp, heavy impact: chairs and tables crashing, the parasol collapsing, pots shattering, glass cracking, the men groaning. Then a quiet breeze and her calm breathing. No music, no voiceover. She may say quietly in Japanese, "返して。", when he takes her phone.
+Continuity:
+Table layout, parasols, storefront, customers and light direction stay consistent. Fallen objects stay where they fell. The coffee stain stays on her T-shirt after it is poured. No blood and no visible injuries; the violence is stylized and clean.
+Emotional direction:
+The viewer must feel growing anger at the man's harassment and admiration for her restraint, so that her response feels completely justified. Then a sudden, deeply satisfying, easy-to-follow takedown, and finally quiet stillness. She is calm, untouchable and in command.

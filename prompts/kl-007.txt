@@ -1,0 +1,320 @@
+Create a 45-second, 16:9, 1080p, hyper-realistic live-action cinematic film showcasing a next-generation myoelectric bionic prosthetic arm designed to support human independence and dexterity.
+
+PROJECT: AURA LIMB
+
+THEME: Technology for Good. Engineering in service of humanity.
+
+The entire film must be captured in ONE SINGLE CONTINUOUS SHOT, combining extreme macro cinematography, precision mechanical movement, scientifically grounded prosthetic technology, natural human performance and emotionally uplifting storytelling.
+
+REFERENCE FRAME LOCK
+
+: Use the uploaded 
+as the exact opening keyframe showing the male subject with a healed below-elbow residual limb positioned beside a precision-engineered prosthetic hand resting on a mechanical fitting platform.
+
+Last Frame: Use the uploaded as the exact closing keyframe showing the same male subject wearing the completed carbon-fiber bionic prosthetic arm, raising his articulated hand with a subtle expression of confidence, accomplishment and wonder.
+
+The First Frame and Last Frame are absolute visual anchors.
+
+Every intermediate stage must develop naturally through visible, interconnected physical actions, transforming the initial configuration in the First Frame into the completed functional prosthesis in the Last Frame.
+
+Preserve the subject's identity, skin tone, physique, hairstyle, clothing, harness, affected arm, residual limb length, prosthetic proportions, mechanical design language and environmental continuity throughout.
+Never switch the affected arm. Never generate an additional biological hand. The opposite biological arm remains anatomically normal and unchanged.
+
+The transformation must be an engineered fitting and activation process, not biological regeneration, magical materialization or superhero armor assembly.
+
+CINEMATIC CAMERA SYSTEM
+One continuous physical camera trajectory throughout all 45 seconds.
+
+The camera behaves like a miniature stabilized robotic cinema probe, travelling alongside the prosthetic system at extremely close range.
+
+Use dynamic macro tracking, precise lateral glides, intimate mechanical flybys, controlled orbital movements, smooth upward tracking and natural focus pulls.
+
+For approximately the first 35 seconds, maintain extreme proximity to the residual limb, socket interface, mechanical forearm, wrist and articulated fingers.
+The camera must feel physically attached to the movement of the technology, following each mechanical action with extraordinary precision.
+
+Fast, purposeful camera movement during mechanical activation. Slower, emotionally expressive camera movement during the human reveal.
+
+Use realistic optical depth of field, natural motion blur, controlled focus breathing and cinematic parallax.
+The camera never passes through solid objects, skin, metallic surfaces or mechanical components.
+
+Maintain continuous spatial orientation from the First Frame to the Last Frame.
+No cuts, hidden cuts, teleportation, montage, transitions or sudden lens changes.
+
+ENVIRONMENT LOCK
+A premium contemporary biomedical engineering and rehabilitation laboratory.
+Large architectural windows, natural daylight, subtle greenery outside, polished metallic workstations, precision instruments, padded rehabilitation supports, warm architectural lighting and realistic clinical equipment.
+
+Maintain the same physical environment throughout.
+Background objects remain spatially consistent as the camera moves. Their apparent movement results only from perspective and parallax.
+The laboratory must feel like a functional research facility rather than a fictional spaceship.
+No excessive holograms, futuristic interfaces, theatrical smoke or unnecessary visual effects.
+
+PROSTHETIC ENGINEERING LOCK
+The bionic prosthetic comprises:
+- Custom-fitted anatomically contoured socket.
+- Skin-compatible protective liner and appropriate electrode contact points.
+- Non-invasive surface electromyography sensors.
+- Lightweight carbon-fiber forearm housing.
+- Brushed titanium-style external structural components.
+- Compact enclosed electric actuators.
+- Precision mechanical linkages.
+- Articulated wrist coupling.
+- Five anatomically proportioned mechanical digits.
+- Opposable mechanical thumb.
+- Rubberized fingertip contact surfaces.
+- Subtle blue operational status indicators.
+- Internal battery and electronic control system.
+
+The socket must fit securely around the healed residual limb.
+
+All attachment mechanisms engage with the protective socket assembly rather than penetrating biological tissue.
+
+Mechanical components retain their physical volume, weight, shape and structural integrity.
+
+The prosthesis visible in the First Frame must become the same prosthesis worn by the subject in the Last Frame.
+
+No parts appearing from nowhere. No expanding metal without a visible mechanical source. No liquid metal. No nanotechnology transformation. No impossible folding geometry.
+
+Every movement follows an understandable mechanical cause and effect.
+
+TIMESTAMPED CONTINUOUS ACTION SEQUENCE
+00:00 - 00:04 | THE MOMENT BEFORE
+Begin exactly with the uploaded First Frame.
+Extreme macro view of the healed residual forearm resting on a padded support beside the unattached prosthetic arm.
+Capture realistic skin pores, fine arm hairs, healed scar texture, subtle muscle tension and natural breathing.
+The prosthetic hand rests securely on its precision mechanical cradle.
+The fingers are partially relaxed. All mechanical structures are motionless.
+The subject makes a small, deliberate forward adjustment of his arm.
+The camera begins an immediate, smooth lateral glide toward the prosthetic coupling interface.
+Natural sunlight reflects across the brushed metal and carbon-fiber surfaces.
+Establish quiet anticipation.
+
+00:04 - 00:09 | PRECISION ALIGNMENT
+The camera accelerates into an intimate macro tracking movement alongside the mechanical cradle.
+A precision positioning mechanism adjusts the orientation of the prosthetic assembly by a few degrees.
+The custom-fitted protective socket and liner are revealed through the existing coupling housing.
+The subject uses his unaffected biological hand to assist the positioning of the socket.
+The residual limb moves gently into the appropriately sized socket.
+Show controlled alignment, natural skin movement and careful contact.
+The socket settles securely without pinching, excessive compression or discomfort.
+The camera closely follows the connection point as external alignment guides retract.
+Mechanical positioning is controlled, gentle and physically believable.
+No bare metal attaches directly to scar tissue.
+
+00:09 - 00:14 | THE CONNECTION
+The camera performs a precise clockwise macro orbit around the socket assembly.
+External retention components engage with the prosthetic housing.
+Small mechanical latches rotate and seat into their corresponding recesses.
+Show individual locking elements moving along existing guides.
+A subtle blue status indicator illuminates, followed by another along the carbon-fiber housing.
+The prosthetic forearm remains supported by the mechanical cradle during fitting.
+The subject briefly contracts the muscles within his residual limb.
+The surface electromyography sensors detect the voluntary muscle activity.
+Represent this through subtle physical responses and restrained status indicators, not visible electricity travelling through the skin.
+No sparks, lightning or fictional neural cables.
+A quiet mechanical confirmation click signals successful engagement.
+
+00:14 - 00:19 | THE MACHINE AWAKENS
+The camera glides rapidly along the carbon-fiber forearm housing toward the articulated wrist.
+Capture individual material details:
+Fine carbon-fiber weave.
+Microscopic machining marks.
+Brushed metallic surfaces.
+Recessed fasteners.
+Protective rubber seals.
+Precision bearings.
+Tightly fitted mechanical joints.
+The fitted prosthetic performs a controlled activation sequence.
+The wrist actuator makes a small rotational adjustment.
+The mechanical thumb moves outward slightly.
+The index finger flexes at its existing articulated joints.
+The remaining fingers respond in a controlled sequence.
+Every mechanical movement has realistic acceleration, deceleration, resistance and stopping behavior.
+Actuators remain properly attached to their corresponding linkages.
+The camera races along the forearm, curves around the wrist and arrives beside the index finger mechanism without cutting.
+
+00:19 - 00:25 | THE FIRST VOLUNTARY MOVEMENT
+Extreme macro cinematography of the articulated mechanical fingers.
+The subject intentionally activates his residual muscles.
+The index finger slowly curls inward.
+The middle finger follows.
+The ring finger and little finger flex naturally according to their mechanical linkage configuration.
+The opposable thumb rotates toward the index finger.
+Show precisely controlled finger articulation, realistic hinge rotation and carefully coordinated motor response.
+The fingers close into a relaxed, natural grasp.
+The hand then opens again.
+Every digit retains its original length, shape and number of joints.
+Exactly five mechanical digits.
+The fingertips never intersect the palm or adjacent fingers.
+No rubber-like bending of metal.
+The motion is initially cautious and then becomes more confident.
+The camera dynamically follows the moving fingertips, maintaining extreme macro proximity.
+Use smooth focus pulls between the foreground fingertip and the mechanical joints behind it.
+
+00:25 - 00:31 | THE ART OF A DELICATE TOUCH
+The camera follows the bionic hand as the subject lifts his fitted arm a short distance above the supporting cradle.
+The cradle remains stationary on the workbench.
+The prosthesis moves naturally with the subject's biological elbow and shoulder.
+A lightweight, unbranded translucent calibration cylinder is positioned on the adjacent work surface.
+The subject carefully moves the mechanical thumb and index finger toward the cylinder.
+The rubberized fingertips establish gentle contact.
+The prosthetic hand performs a controlled precision pinch.
+The remaining fingers maintain a naturally relaxed position.
+The cylinder is lifted approximately three centimeters above the work surface.
+Maintain perfect physical contact between the fingertips and the object.
+The cylinder responds naturally to gravity and grip pressure.
+No floating, slipping through fingers, magnetic levitation or unexplained motion.
+The subject holds the cylinder momentarily, then gently returns it to its original position.
+The object remains stable on the workbench.
+The fingers release naturally.
+This is the emotional and technical centerpiece of the film.
+The machine is not demonstrating destructive strength.
+It is demonstrating control, precision and a meaningful everyday capability.
+
+00:31 - 00:36 | HUMAN AND TECHNOLOGY IN MOTION
+The camera tracks around the released mechanical hand, moving from the fingertips toward the wrist and then back along the fitted carbon-fiber forearm.
+The subject performs a smooth, controlled wrist orientation adjustment.
+His biological elbow flexes naturally.
+His shoulder and upper arm respond with believable human biomechanics.
+The fitted socket remains stable and anatomically aligned.
+The prosthetic arm never stretches, changes dimensions or separates from the socket.
+The subject rotates the palm upward and observes the hand.
+The fingers open into a relaxed, expressive position.
+The camera begins a smooth upward spiral, transitioning from extreme macro detail into a close cinematic portrait.
+The subject's face gradually enters focus.
+His expression changes from concentrated attention to quiet amazement.
+Natural eye movement.
+Subtle changes in facial muscle tension.
+A small, restrained smile begins forming.
+No exaggerated acting.
+
+00:36 - 00:41 | THE HUMAN REVEAL
+The camera continues its uninterrupted movement, gradually increasing its distance from the subject.
+Reveal the fitted bionic arm in relation to his complete upper body.
+The subject naturally straightens his posture.
+His unaffected biological arm remains relaxed and anatomically unchanged.
+The prosthetic forearm rises gently.
+The mechanical fingers flex once more before opening naturally toward the ceiling.
+Subtle blue indicators remain steady.
+The polished metal catches the warm laboratory lighting.
+The subject looks at his prosthetic hand, then gradually lifts his gaze.
+His expression communicates confidence, agency, curiosity and optimism.
+The camera moves into a controlled low-angle cinematic hero composition, progressively approaching the exact camera position and perspective established in the Last Frame.
+This must feel like a genuine human moment, not a superhero pose or commercial advertisement.
+
+00:41 - 00:45 | THE FUTURE IS HUMAN
+Resolve smoothly into the exact composition of the uploaded Last Frame.
+The same subject stands confidently in the laboratory with the fully fitted carbon-fiber bionic prosthetic arm raised naturally.
+Match the Last Frame's framing, camera angle, subject position, wrist orientation, open finger arrangement, facial expression, lighting and overall composition.
+The arm is fully integrated with the custom socket.
+The prosthetic remains structurally identical throughout the closing movement.
+A subtle breath and natural facial micro-expression bring the final moment to life.
+The camera gradually settles into the precise Last Frame composition.
+Hold the final composition for approximately one second.
+End with dignity, optimism and quiet cinematic power.
+No fade to black.
+No additional transition after the Last Frame.
+
+HYPER-REALISTIC VISUAL EXECUTION
+Feature-film-quality live-action cinematography.
+Photographically accurate skin texture.
+Natural subsurface skin scattering.
+Realistic healed scar tissue.
+Anatomically correct muscular movement.
+Physically accurate reflections.
+Detailed carbon-fiber material structure.
+Brushed metallic surfaces.
+Realistic surface imperfections.
+Natural optical bokeh.
+Consistent exposure.
+Controlled cinematic contrast.
+Realistic contact shadows.
+Subtle atmospheric depth.
+Accurate gravity and inertia.
+Realistic mechanical tolerances.
+Coherent spatial geometry.
+Natural human performance.
+Every frame should look like footage captured inside an actual advanced biomedical engineering laboratory.
+Avoid the artificial perfection of conventional CGI.
+The technology should feel commercially plausible, physically tangible and carefully engineered.
+
+SOUND DESIGN
+If native audio generation is available, create synchronized cinematic sound design.
+Quiet laboratory room tone.
+Subtle ventilation ambience.
+Natural fabric movement.
+Soft mechanical positioning sounds.
+Precision metallic engagement clicks.
+Controlled miniature electric motor whirs.
+Delicate actuator movements.
+Muted wrist rotation sounds.
+Soft rubberized fingertip contact.
+Gentle cylinder placement on the metallic workbench.
+Natural human breathing.
+Build a restrained, emotionally uplifting cinematic score using soft piano, subtle ambient textures and gradually rising strings.
+The mechanical ASMR remains prominent.
+No aggressive industrial music.
+No explosive activation sounds.
+No exaggerated robotic noises.
+No dialogue.
+No narration.
+
+ABSOLUTE CONTINUITY AND NEGATIVE CONSTRAINTS
+One continuous camera shot for the entire 45 seconds.
+Exact First Frame opening.
+Exact Last Frame ending.
+No scene cuts.
+No teleportation.
+No location changes.
+No camera passing through solid surfaces.
+No sudden perspective changes.
+No anatomical distortion.
+No extra fingers.
+No missing mechanical fingers.
+No duplicated hands.
+No switching the affected arm.
+No changing the amputation level.
+No regenerated biological hand.
+No disappearing components.
+No impossible mechanical assembly.
+No floating mechanical parts.
+No exposed tissue.
+No blood.
+No surgical procedures.
+No metal penetrating skin.
+No direct attachment to exposed bone.
+No fictional energy effects.
+No liquid-metal transformations.
+No exaggerated robotic strength.
+No military technology.
+No weapons.
+No superhero armor.
+No body horror.
+No cyberpunk aesthetic.
+No cartoon rendering.
+No cheap CGI.
+No synthetic plastic-looking skin.
+No random holograms.
+No text overlays.
+No subtitles.
+No invented branding.
+No interface graphics.
+
+CREATIVE INTENT
+This is not a film about replacing humanity with machines.
+It is a film about technology expanding human possibilities.
+The most powerful moment is not the mechanical activation itself, but the controlled movement of two mechanical fingertips gently lifting a small everyday object.
+Precision over power.
+Human agency over spectacle.
+Engineering over magic.
+Dignity over sympathy.
+
+The finished film must combine the visual intensity of premium macro cinematography, the scientific credibility of contemporary prosthetic engineering and the emotional impact of a cinematic human story.
+
+The First Frame represents anticipation and possibility.
+The Last Frame represents human agency, independence and accomplishment.
+
+The entire uninterrupted 45-second journey connects these two moments through physically believable engineering and authentic human emotion.
+
+AURA LIMB.
+Technology designed around humanity.
