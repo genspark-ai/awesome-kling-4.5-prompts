@@ -4,7 +4,7 @@
 
 # 🚀 Awesome Kling 4.5 Preview Prompts
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Prompts](https://img.shields.io/badge/prompts-43-orange) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-green)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Prompts](https://img.shields.io/badge/prompts-42-orange) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-green)
 
 > そのまま使える Kling 4.5 Preview プロンプトを、生成結果つきで紹介します。ワンクリックで Genspark のモデル画面が開き、短めのプロンプトは入力済みになります。
 
@@ -28,8 +28,8 @@
 
 | | |
 |---|---|
-| このリポジトリのプロンプト数 | **43** |
-| 最終更新 | 2026-12-31 09:57 UTC |
+| このリポジトリのプロンプト数 | **42** |
+| 最終更新 | 2026-12-31 10:00 UTC |
 
 ## 🔥 注目
 
@@ -757,34 +757,7 @@ THEATRICAL ANIME AERIAL DRAMA。総尺45秒、アスペクト比1:1。人が乗�
 
 ---
 
-### No. 23: The Last Summoning
-
-![landscape](https://img.shields.io/badge/-landscape-blue)
-
-#### 結果
-<a href="https://github.com/genspark-ai/awesome-kling-4.5-prompts/releases/download/videos/kl-023.mp4"><img src="assets/posters/kl-023.jpg" width="640"></a>
-
-[動画を見る](https://github.com/genspark-ai/awesome-kling-4.5-prompts/releases/download/videos/kl-023.mp4)
-
-#### プロンプト
-```text
-Genre: Cinematic dark fantasy, cosmic horror
-Visual language: Photorealistic dark fantasy with monumental scale, grounded physicality and atmospheric storytelling. Shot on ARRI Alexa 65 with vintage anamorphic lenses, subtle film grain, organic lens breathing, restrained halation and deep, textured shadows.
-
-The entire sequence maintains the visual identity of the reference image. Desaturated sage-green skies, weathered ivory bones, charcoal-black fabrics, pale golden sunlight and supernatural emerald luminescence. Every magical phenomenon interacts physically with the environment, affecting l ...
-```
-
-**[プロンプト全文を見る（13318 文字）](prompts/kl-023.txt)**
-
-**ここがいい:** Starts with the villain as the biggest thing in frame and ends with him as the smallest, one idea held for the whole clip.
-
-**作者:** [@techhalla](https://x.com/techhalla) | **元投稿:** [元投稿](https://x.com/techhalla/status/2132687098834829537)
-
-**[👉 プロンプトをコピーして Genspark で Kling 4.5 Preview を開く →](https://www.genspark.ai/media-studio?mode=video&model=kling%2Fv4.5-preview&utm_source=github&utm_medium=awesome&utm_campaign=awesome-kling-4.5-prompts&utm_content=kl-023)**
-
----
-
-### No. 24: Crimson Thunder: a rooftop battle in the rain
+### No. 23: Crimson Thunder: a rooftop battle in the rain
 
 ![action](https://img.shields.io/badge/-action-blue)
 
@@ -851,7 +824,7 @@ Thunder, heavy rain, metallic sword clashes, electrical discharges, powerful cin
 
 ---
 
-### No. 25: She only wanted to finish her coffee
+### No. 24: She only wanted to finish her coffee
 
 ![action](https://img.shields.io/badge/-action-blue)
 
@@ -877,7 +850,7 @@ The small story:
 
 ---
 
-### No. 26: Night Shift: one camera through a storm city
+### No. 25: Night Shift: one camera through a storm city
 
 ![one take](https://img.shields.io/badge/-one%20take-blue)
 
@@ -905,7 +878,7 @@ Read the 3 by 3 storyboard left to right, top row to bottom. The nine images are
 
 ---
 
-### No. 27: Sword practice in a copper space helmet
+### No. 26: Sword practice in a copper space helmet
 
 ![performance](https://img.shields.io/badge/-performance-blue)
 
@@ -931,7 +904,7 @@ Cinematic 30-second sequence of a woman practising her sword skills in the middl
 
 ---
 
-### No. 28: Two fighters on a stone bridge in the storm
+### No. 27: Two fighters on a stone bridge in the storm
 
 ![action](https://img.shields.io/badge/-action-blue)
 
@@ -973,7 +946,7 @@ Cinematic 30-second sequence of a woman practising her sword skills in the middl
 
 ---
 
-### No. 29: Neon Shrine: a duel between two frames
+### No. 28: Neon Shrine: a duel between two frames
 
 ![action](https://img.shields.io/badge/-action-blue)
 
@@ -998,7 +971,7 @@ Generate a continuous, unbroken 45-second high-octane 2D anime rooftop duel in 1
 
 ---
 
-### No. 30: Samurai cat against ninja raccoon
+### No. 29: Samurai cat against ninja raccoon
 
 ![comedy](https://img.shields.io/badge/-comedy-blue)
 
@@ -1039,7 +1012,7 @@ Lighting: cool blue moonlight with warm orange lantern accents. Sound: sword cla
 
 ---
 
-### No. 31: The god no one has ever touched
+### No. 30: The god no one has ever touched
 
 ![action](https://img.shields.io/badge/-action-blue)
 
@@ -1065,7 +1038,7 @@ The entire sequence takes place in a flooded abandoned shrine stretching endless
 
 ---
 
-### No. 32: Skateboard run through a sunset city
+### No. 31: Skateboard run through a sunset city
 
 ![animation](https://img.shields.io/badge/-animation-blue)
 
@@ -1115,7 +1088,7 @@ FINAL IMPRESSION: A visually spectacular anime skateboarding sequence that feels
 
 ---
 
-### No. 33: Lifeboat launch in a winter gale
+### No. 32: Lifeboat launch in a winter gale
 
 ![one take](https://img.shields.io/badge/-one%20take-blue)
 
@@ -1161,7 +1134,7 @@ Sound: rain on the roof, the pager, boots on concrete, zips and buckles, the doo
 
 ---
 
-### No. 34: Candy town heroes against the cake monster
+### No. 33: Candy town heroes against the cake monster
 
 ![action](https://img.shields.io/badge/-action-blue)
 
@@ -1188,7 +1161,7 @@ The top row is the four heroes, left to right. Their faces, hair, costumes, prop
 
 ---
 
-### No. 35: Lightning runner against the lava fist in a bar
+### No. 34: Lightning runner against the lava fist in a bar
 
 ![action](https://img.shields.io/badge/-action-blue)
 
@@ -1272,7 +1245,7 @@ Consistent faces, hairstyles, proportions, outfits and bar layout. Environmental
 
 ---
 
-### No. 36: Martial arts in a flooded greenhouse
+### No. 35: Martial arts in a flooded greenhouse
 
 ![action](https://img.shields.io/badge/-action-blue)
 
@@ -1316,7 +1289,7 @@ Make the entire sequence feel like a high-budget animated action film.
 
 ---
 
-### No. 37: The Golden Lane: a bowling alley ambush
+### No. 36: The Golden Lane: a bowling alley ambush
 
 ![animation](https://img.shields.io/badge/-animation-blue)
 
@@ -1343,7 +1316,7 @@ Begin in a soft, painted 3D world. On the cyan flash in Shot 09, turn the entire
 
 ---
 
-### No. 38: Dad, say something: a family dinner
+### No. 37: Dad, say something: a family dinner
 
 ![performance](https://img.shields.io/badge/-performance-blue)
 
@@ -1370,7 +1343,7 @@ MARTIN, THE FATHER: a man around sixty, short grey hair, a neat  ...
 
 ---
 
-### No. 39: How a small water cub makes clouds
+### No. 38: How a small water cub makes clouds
 
 ![one take](https://img.shields.io/badge/-one%20take-blue)
 
@@ -1395,7 +1368,7 @@ Preserve the exceptional visual fidelity of the reference image throughout the e
 
 ---
 
-### No. 40: She snaps her fingers and the army falls
+### No. 39: She snaps her fingers and the army falls
 
 ![action](https://img.shields.io/badge/-action-blue)
 
@@ -1417,7 +1390,7 @@ epic and dynamic cinematic scene in heavy pouring rain. The camera zooms out to 
 
 ---
 
-### No. 41: Heartbreak in black, white and red
+### No. 40: Heartbreak in black, white and red
 
 ![performance](https://img.shields.io/badge/-performance-blue)
 
@@ -1447,7 +1420,7 @@ Use an absolutely restricted three-color palette: saturated vermilion red, pure 
 
 ---
 
-### No. 42: A miniature harbor town inside a coffee cup
+### No. 41: A miniature harbor town inside a coffee cup
 
 ![transformation](https://img.shields.io/badge/-transformation-blue)
 
@@ -1469,7 +1442,7 @@ An extraordinary macro cinematic shot of a freshly brewed coffee cup sitting on 
 
 ---
 
-### No. 43: A tabby cat runs a ramen stall in the rain
+### No. 42: A tabby cat runs a ramen stall in the rain
 
 ![comedy](https://img.shields.io/badge/-comedy-blue)
 
