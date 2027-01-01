@@ -4,7 +4,7 @@
 
 # 🚀 Awesome Kling 4.5 Preview Prompts
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Prompts](https://img.shields.io/badge/prompts-44-orange) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-green)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Prompts](https://img.shields.io/badge/prompts-46-orange) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-green)
 
 > 真实可复制的 Kling 4.5 Preview 提示词，每条都附效果。点一下就能在 Genspark 打开这个模型，较短的提示词会自动填好。
 
@@ -28,8 +28,8 @@
 
 | | |
 |---|---|
-| 本仓库提示词数 | **44** |
-| 最近更新 | 2027-01-01 02:11 UTC |
+| 本仓库提示词数 | **46** |
+| 最近更新 | 2027-01-01 02:23 UTC |
 
 ## 🔥 精选
 
@@ -1555,6 +1555,138 @@ AUDIO: no music. Summer cicadas, steam hissing, a deep metallic roar, trolley ra
 **作者:** [@pabloprompt](https://x.com/pabloprompt) | **原帖:** [原帖](https://x.com/pabloprompt/status/2133164123043348887)
 
 **[👉 在 Genspark 用这条提示词 →](https://www.genspark.ai/media-studio?mode=video&model=kling%2Fv4.5-preview&prompt=STYLE%3A+modern+TV+anime%2C+hand-drawn+2D%2C+clean+confident+linework%2C+bright+saturated+summer+colors%2C+deep+blue+sky+with+big+white+clouds%2C+simple+cel+shading.+Loose+expressive+sakuga+in+the+action%3A+smear+frames%2C+impact+frames%2C+thick+speed+lines%2C+debris+and+leaves+flying.+16%3A9.+No+text%2C+no+subtitles.%0A%40GRANNY%3A+tiny+elderly+Japanese+woman%2C+hunched%2C+hair+in+pink+curlers+under+a+hairnet%2C+flowered+housecoat%2C+white+apron%2C+wooden+sandals%2C+pulling+a+red-and-green+tartan+shopping+trolley%2C+holding+a+plastic+bag+with+long+leeks+sticking+out.%0A%40DRAGON%3A+giant+mechanical+dragon%2C+chrome-silver+armored+scales%2C+glowing+blue+eyes%2C+steam+vents+along+its+back%2C+huge+clawed+feet.%0ALOCATION%3A+quiet+sunny+small-town+street%2C+zebra+crossing%2C+low+houses%2C+electric+poles+and+wires%2C+a+lamp+post+on+the+far+sidewalk.%0A0.0-2.5s++Low+wide+shot%3A+%40GRANNY+stands+at+the+edge+of+the+sidewalk+on+screen+left%2C+trolley+beside+her.+%40DRAGON+lies+coiled+across+the+zebra+crossing%2C+its+head+on+screen+right.+She+takes+one+step+onto+the+crossing%3B+the+dragon%27s+head+swings+down+in+front+of+her+and+snorts+a+blast+of+steam+that+ruffles+her+curlers.%0A2.5-5.0s++Close-up+on+%40GRANNY%3A+she+looks+up%2C+completely+unimpressed%2C+and+gives+a+polite+little+smile.+%22%E3%81%A1%E3%82%87%E3%81%A3%E3%81%A8%E3%80%81%E3%81%A9%E3%81%84%E3%81%A6%E3%81%8F%E3%82%8C%E3%82%8B%EF%BC%9F%22%0A5.0-7.0s++%40DRAGON+rears+up+and+roars%2C+jaws+wide%2C+throat+glowing+blue%2C+the+wind+whipping+her+apron+and+rattling+the+trolley.+%40GRANNY+doesn%27t+move%2C+closes+her+eyes+and+sighs.+%22%E3%81%BE%E3%81%A3%E3%81%9F%E3%81%8F%E2%80%A6%22%0A7.0-10.0s+Close-up+on+the+trolley%3A+she+taps+the+handle+once.+With+heavy+mechanical+clanks+the+tartan+trolley+unfolds%2C+panels+sliding+open%2C+wheels+locking+into+the+ground%2C+two+thick+cannon+barrels+extending+forward%2C+gun+ports+glowing.%0A10.0-12.0s+Low+angle%3A+%40GRANNY+braces+the+cannon+trolley+with+one+hand%2C+the+bag+of+leeks+still+in+the+other%2C+and+fires.+Two+huge+blue-white+blasts%2C+impact+frame%2C+the+recoil+slides+her+sandals+back+across+the+asphalt%2C+leeks+flapping.+%40DRAGON+is+blown+backward%2C+rolling+across+the+street+and+slamming+into+the+lamp+post+in+a+cloud+of+smoke.%0A12.0-14.0s+Wide+shot%3A+the+trolley+folds+back+into+a+normal+shopping+trolley.+%40GRANNY+calmly+walks+across+the+zebra+crossing+pulling+it%2C+giving+a+tiny+bow+toward+the+smoking%2C+twitching+dragon.+%22%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%AD%22%0A14.0-15.0s+%40GRANNY+keeps+walking+toward+screen+right+while+a+small+broken+gear+rolls+out+from+the+dragon%27s+mouth+and+wobbles+to+a+stop.+Hold.%0AAUDIO%3A+no+music.+Summer+cicadas%2C+steam+hissing%2C+a+deep+metallic+roar%2C+trolley+rattling%2C+heavy+mechanical+unfolding+clanks%2C+two+massive+cannon+blasts%2C+metal+crashing+into+the+lamp+post%2C+then+cicadas+again+and+the+squeak+of+the+trolley+wheels.&utm_source=github&utm_medium=awesome&utm_campaign=awesome-kling-4.5-prompts&utm_content=kl-045)**
+
+---
+
+### No. 45: The Ride: sandboarding a moving desert convoy in gouache
+
+![action](https://img.shields.io/badge/-action-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-kling-4.5-prompts/releases/download/videos/kl-046.mp4"><img src="assets/posters/kl-046.jpg" width="640"></a>
+
+[看视频](https://github.com/genspark-ai/awesome-kling-4.5-prompts/releases/download/videos/kl-046.mp4)
+
+#### 提示词
+<details><summary>30-second animated extreme sports short — THE RIDE, 16:9. A fearless young sandboarder treats a working desert convoy like his favorite downhill run. SSX Tricky exuberance, fisheye skate cinematography and immense desert scale.
+
+FIRST FRAME — @Image1
+
+Immediately cut full-screen  ...</summary>
+
+```text
+30-second animated extreme sports short — THE RIDE, 16:9. A fearless young sandboarder treats a working desert convoy like his favorite downhill run. SSX Tricky exuberance, fisheye skate cinematography and immense desert scale.
+
+FIRST FRAME — @Image1
+
+Immediately cut full-screen to the landscape reference. Match its outfit, board and palette. Additional portraits guide facial identity only. One rider. No panels.
+
+VISUAL STYLE — PAINT EVERY FRAME
+
+Boxy gouache painting. Broad square brush marks, opaque angular planes of color, broken dry edges catching the tooth of paper. Loose brushwork even on mechanical details. Bleached ivory sky, apricot dunes, charcoal shadows. Hot orange engines and sparks. Sand lifts in thick ochre ribbons tearing into cream flecks. Fast foreground passes stretch into directional paint smears. No glossy CGI or photorealism.
+
+RIDER AND CAMERA
+
+Dark curls, layered technical suit, weathered scarf and torn cloak. One battered metal sandboard with twin cylindrical boosters. Shoulders initiate turns, hips drive the edge, knees absorb impact. Cloth snaps a beat behind him.
+
+Film like another rider chasing inches away. Let him outrun the lens. Alternate fisheye pursuit with planted cameras he nearly clips. Cut on contact.
+
+0–3.5 SECONDS — CHASE THE BOARD
+
+He flings the board over a cliff and leaps after it. Camera shoots above his shoulder and pitches straight down. Brief weightlessness. Accelerate violently with him. He stamps both boots onto the falling board and compresses against the steep dune.
+
+3.5–6 SECONDS — IGNITION AND SAND WIPE
+
+Both turbines ignite instantly on contact. He rockets away, carving toward a ground-level camera. A curling sheet of painted sand completely obscures the lens. Hide the cut inside the moving pigment.
+
+6–10 SECONDS — WALLRIDE TO RAIL
+
+He rides onto a moving vehicle's vertical flank, sparks scattering underneath. He pops sideways onto a roof rail. Camera mounted directly ahead catches him sliding toward us.
+
+10–14 SECONDS — MOVING HANDPLANT
+
+He launches toward another vehicle. One palm catches its roof edge. Hips vault overhead, board swinging above him. Brief inverted silhouette. He pushes away and rides back onto the sand.
+
+14–17 SECONDS — CLOSE CALL
+
+A low-flying aircraft crosses his path. He flashes past its cockpit before ducking beneath another moving vehicle. Darkness. Explosive sunlight.
+
+17–21 SECONDS — SURF THE DESERT
+
+A massive sand wave rises alongside him. He carves into the curling wall. Follow behind his heels inside the amber barrel. The opening shrinks ahead.
+
+21–23 SECONDS — THE LIP
+
+He compresses, fires both boosters and launches through the collapsing crest. Engines cut.
+
+23–27 SECONDS — SIGNATURE TRICK
+
+Uninterrupted side-tracking shot. Corked backflip. Both boots release. He grabs the board and swings it overhead. Stretch time at the apex as a colossal desert creature breaches beneath him. Recover the board and spot the landing.
+
+27–30 SECONDS — STOMP AND SPRAY
+
+Snap to full speed. Aggressive fisheye landing. He slashes across the lens, repeating the opening sand wipe. Smash to black.
+
+SOUND AND EDITING
+
+Twin ignition, rail chatter, rushing sand, mechanical wingbeats. Silence at the apex. Heavy landing impact. Effects only. No music, dialogue, text or HUD.
+```
+
+</details>
+
+**好在哪:** The prompt describes the paint itself, from square brush marks to dry edges, so a fast stunt run still looks hand painted. The author cut two generations together.
+
+**作者:** [@hellorob](https://x.com/hellorob) | **原帖:** [原帖](https://x.com/hellorob/status/2133818462610858194)
+
+**[👉 在 Genspark 用这条提示词 →](https://www.genspark.ai/media-studio?mode=video&model=kling%2Fv4.5-preview&prompt=30-second+animated+extreme+sports+short+%E2%80%94+THE+RIDE%2C+16%3A9.+A+fearless+young+sandboarder+treats+a+working+desert+convoy+like+his+favorite+downhill+run.+SSX+Tricky+exuberance%2C+fisheye+skate+cinematography+and+immense+desert+scale.%0A%0AFIRST+FRAME+%E2%80%94+%40Image1%0A%0AImmediately+cut+full-screen+to+the+landscape+reference.+Match+its+outfit%2C+board+and+palette.+Additional+portraits+guide+facial+identity+only.+One+rider.+No+panels.%0A%0AVISUAL+STYLE+%E2%80%94+PAINT+EVERY+FRAME%0A%0ABoxy+gouache+painting.+Broad+square+brush+marks%2C+opaque+angular+planes+of+color%2C+broken+dry+edges+catching+the+tooth+of+paper.+Loose+brushwork+even+on+mechanical+details.+Bleached+ivory+sky%2C+apricot+dunes%2C+charcoal+shadows.+Hot+orange+engines+and+sparks.+Sand+lifts+in+thick+ochre+ribbons+tearing+into+cream+flecks.+Fast+foreground+passes+stretch+into+directional+paint+smears.+No+glossy+CGI+or+photorealism.%0A%0ARIDER+AND+CAMERA%0A%0ADark+curls%2C+layered+technical+suit%2C+weathered+scarf+and+torn+cloak.+One+battered+metal+sandboard+with+twin+cylindrical+boosters.+Shoulders+initiate+turns%2C+hips+drive+the+edge%2C+knees+absorb+impact.+Cloth+snaps+a+beat+behind+him.%0A%0AFilm+like+another+rider+chasing+inches+away.+Let+him+outrun+the+lens.+Alternate+fisheye+pursuit+with+planted+cameras+he+nearly+clips.+Cut+on+contact.%0A%0A0%E2%80%933.5+SECONDS+%E2%80%94+CHASE+THE+BOARD%0A%0AHe+flings+the+board+over+a+cliff+and+leaps+after+it.+Camera+shoots+above+his+shoulder+and+pitches+straight+down.+Brief+weightlessness.+Accelerate+violently+with+him.+He+stamps+both+boots+onto+the+falling+board+and+compresses+against+the+steep+dune.%0A%0A3.5%E2%80%936+SECONDS+%E2%80%94+IGNITION+AND+SAND+WIPE%0A%0ABoth+turbines+ignite+instantly+on+contact.+He+rockets+away%2C+carving+toward+a+ground-level+camera.+A+curling+sheet+of+painted+sand+completely+obscures+the+lens.+Hide+the+cut+inside+the+moving+pigment.%0A%0A6%E2%80%9310+SECONDS+%E2%80%94+WALLRIDE+TO+RAIL%0A%0AHe+rides+onto+a+moving+vehicle%27s+vertical+flank%2C+sparks+scattering+underneath.+He+pops+sideways+onto+a+roof+rail.+Camera+mounted+directly+ahead+catches+him+sliding+toward+us.%0A%0A10%E2%80%9314+SECONDS+%E2%80%94+MOVING+HANDPLANT%0A%0AHe+launches+toward+another+vehicle.+One+palm+catches+its+roof+edge.+Hips+vault+overhead%2C+board+swinging+above+him.+Brief+inverted+silhouette.+He+pushes+away+and+rides+back+onto+the+sand.%0A%0A14%E2%80%9317+SECONDS+%E2%80%94+CLOSE+CALL%0A%0AA+low-flying+aircraft+crosses+his+path.+He+flashes+past+its+cockpit+before+ducking+beneath+another+moving+vehicle.+Darkness.+Explosive+sunlight.%0A%0A17%E2%80%9321+SECONDS+%E2%80%94+SURF+THE+DESERT%0A%0AA+massive+sand+wave+rises+alongside+him.+He+carves+into+the+curling+wall.+Follow+behind+his+heels+inside+the+amber+barrel.+The+opening+shrinks+ahead.%0A%0A21%E2%80%9323+SECONDS+%E2%80%94+THE+LIP%0A%0AHe+compresses%2C+fires+both+boosters+and+launches+through+the+collapsing+crest.+Engines+cut.%0A%0A23%E2%80%9327+SECONDS+%E2%80%94+SIGNATURE+TRICK%0A%0AUninterrupted+side-tracking+shot.+Corked+backflip.+Both+boots+release.+He+grabs+the+board+and+swings+it+overhead.+Stretch+time+at+the+apex+as+a+colossal+desert+creature+breaches+beneath+him.+Recover+the+board+and+spot+the+landing.%0A%0A27%E2%80%9330+SECONDS+%E2%80%94+STOMP+AND+SPRAY%0A%0ASnap+to+full+speed.+Aggressive+fisheye+landing.+He+slashes+across+the+lens%2C+repeating+the+opening+sand+wipe.+Smash+to+black.%0A%0ASOUND+AND+EDITING%0A%0ATwin+ignition%2C+rail+chatter%2C+rushing+sand%2C+mechanical+wingbeats.+Silence+at+the+apex.+Heavy+landing+impact.+Effects+only.+No+music%2C+dialogue%2C+text+or+HUD.&utm_source=github&utm_medium=awesome&utm_campaign=awesome-kling-4.5-prompts&utm_content=kl-046)**
+
+---
+
+### No. 46: Violet against emerald: a rooftop duel under a red moon
+
+![animation](https://img.shields.io/badge/-animation-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-kling-4.5-prompts/releases/download/videos/kl-047.mp4"><img src="assets/posters/kl-047.jpg" width="640"></a>
+
+[看视频](https://github.com/genspark-ai/awesome-kling-4.5-prompts/releases/download/videos/kl-047.mp4)
+
+#### 提示词
+<details><summary>Create a spectacular 40-second cinematic 2D anime action sequence featuring two beautiful adult female warriors battling across the rooftops of a futuristic neon-lit city at midnight.
+
+The first warrior has long midnight-black hair, violet eyes, a fitted purple-and-black combat j ...</summary>
+
+```text
+Create a spectacular 40-second cinematic 2D anime action sequence featuring two beautiful adult female warriors battling across the rooftops of a futuristic neon-lit city at midnight.
+
+The first warrior has long midnight-black hair, violet eyes, a fitted purple-and-black combat jacket, high-waisted trousers, elegant armored boots and a glowing violet sword.
+
+The second warrior has short platinum-blonde hair, emerald eyes, a stylish emerald-and-gold battle outfit, fitted trousers, metallic shoulder armor and twin glowing blades. Both wear bold, attractive yet decent outfits.
+
+0–8s: Under a crimson moon, the two warriors face each other on a rain-soaked rooftop before suddenly charging forward.
+
+8–18s: An intense sword fight unfolds with rapid blade clashes, acrobatic jumps, defensive movements and brilliant sparks reflecting against wet surfaces.
+
+18–28s: The battle continues across neighboring rooftops, through illuminated billboards and narrow elevated bridges, with dynamic tracking shots.
+
+28–36s: The warriors unleash powerful violet and emerald energy attacks, creating a spectacular shockwave above the city.
+
+36–40s: Both land on opposite rooftops. The blonde warrior's blades shatter, and she gracefully accepts defeat as the rain begins to settle.
+
+Premium hand-drawn anime animation, fluid combat choreography, stunning character designs, neon reflections, dramatic camera angles, expressive faces, original electronic orchestral music and synchronized sound effects.
+
+FINAL LOCK: Exactly two consistent original adult female warriors, bold but modest outfits, no cleavage, blood, gore, logos or existing anime IP.
+
+40 seconds, 1080p, 16:9.
+```
+
+</details>
+
+**好在哪:** Two fighters with clearly separate colors and five timed beats keep a fast sword fight easy to follow.
+
+**作者:** [@john_my07](https://x.com/john_my07) | **原帖:** [原帖](https://x.com/john_my07/status/2137556176825180309)
+
+**[👉 在 Genspark 用这条提示词 →](https://www.genspark.ai/media-studio?mode=video&model=kling%2Fv4.5-preview&prompt=Create+a+spectacular+40-second+cinematic+2D+anime+action+sequence+featuring+two+beautiful+adult+female+warriors+battling+across+the+rooftops+of+a+futuristic+neon-lit+city+at+midnight.%0A%0AThe+first+warrior+has+long+midnight-black+hair%2C+violet+eyes%2C+a+fitted+purple-and-black+combat+jacket%2C+high-waisted+trousers%2C+elegant+armored+boots+and+a+glowing+violet+sword.%0A%0AThe+second+warrior+has+short+platinum-blonde+hair%2C+emerald+eyes%2C+a+stylish+emerald-and-gold+battle+outfit%2C+fitted+trousers%2C+metallic+shoulder+armor+and+twin+glowing+blades.+Both+wear+bold%2C+attractive+yet+decent+outfits.%0A%0A0%E2%80%938s%3A+Under+a+crimson+moon%2C+the+two+warriors+face+each+other+on+a+rain-soaked+rooftop+before+suddenly+charging+forward.%0A%0A8%E2%80%9318s%3A+An+intense+sword+fight+unfolds+with+rapid+blade+clashes%2C+acrobatic+jumps%2C+defensive+movements+and+brilliant+sparks+reflecting+against+wet+surfaces.%0A%0A18%E2%80%9328s%3A+The+battle+continues+across+neighboring+rooftops%2C+through+illuminated+billboards+and+narrow+elevated+bridges%2C+with+dynamic+tracking+shots.%0A%0A28%E2%80%9336s%3A+The+warriors+unleash+powerful+violet+and+emerald+energy+attacks%2C+creating+a+spectacular+shockwave+above+the+city.%0A%0A36%E2%80%9340s%3A+Both+land+on+opposite+rooftops.+The+blonde+warrior%27s+blades+shatter%2C+and+she+gracefully+accepts+defeat+as+the+rain+begins+to+settle.%0A%0APremium+hand-drawn+anime+animation%2C+fluid+combat+choreography%2C+stunning+character+designs%2C+neon+reflections%2C+dramatic+camera+angles%2C+expressive+faces%2C+original+electronic+orchestral+music+and+synchronized+sound+effects.%0A%0AFINAL+LOCK%3A+Exactly+two+consistent+original+adult+female+warriors%2C+bold+but+modest+outfits%2C+no+cleavage%2C+blood%2C+gore%2C+logos+or+existing+anime+IP.%0A%0A40+seconds%2C+1080p%2C+16%3A9.&utm_source=github&utm_medium=awesome&utm_campaign=awesome-kling-4.5-prompts&utm_content=kl-047)**
 
 ---
 
