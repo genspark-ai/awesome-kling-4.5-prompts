@@ -4,7 +4,7 @@
 
 # 🚀 Awesome Kling 4.5 Preview Prompts
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Prompts](https://img.shields.io/badge/prompts-42-orange) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-green)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Prompts](https://img.shields.io/badge/prompts-44-orange) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-green)
 
 > 바로 복사해 쓸 수 있는 Kling 4.5 Preview 프롬프트를 결과물과 함께 모았습니다. 클릭 한 번으로 Genspark에서 모델이 열리고, 짧은 프롬프트는 자동으로 입력됩니다.
 
@@ -28,8 +28,8 @@
 
 | | |
 |---|---|
-| 이 저장소의 프롬프트 수 | **42** |
-| 마지막 업데이트 | 2027-01-01 00:22 UTC |
+| 이 저장소의 프롬프트 수 | **44** |
+| 마지막 업데이트 | 2027-01-01 02:11 UTC |
 
 ## 🔥 추천
 
@@ -1461,6 +1461,100 @@ A tabby cat runs a tiny ramen stall on a rainy night and proudly serves a steami
 **작성자:** [@minchoi](https://x.com/minchoi) | **원본 게시물:** [원본 게시물](https://x.com/minchoi/status/2132517559983276157)
 
 **[👉 Genspark에서 이 프롬프트 사용하기 →](https://www.genspark.ai/media-studio?mode=video&model=kling%2Fv4.5-preview&prompt=A+tabby+cat+runs+a+tiny+ramen+stall+on+a+rainy+night+and+proudly+serves+a+steaming+bowl+to+a+tired+dog+in+a+yellow+raincoat.&utm_source=github&utm_medium=awesome&utm_campaign=awesome-kling-4.5-prompts&utm_content=kl-043)**
+
+---
+
+### No. 43: Someone is watching the line cook: a 3am kitchen thriller
+
+![multi-shot](https://img.shields.io/badge/-multi-shot-blue)
+
+#### 결과
+<a href="https://github.com/genspark-ai/awesome-kling-4.5-prompts/releases/download/videos/kl-044.mp4"><img src="assets/posters/kl-044.jpg" width="640"></a>
+
+[영상 보기](https://github.com/genspark-ai/awesome-kling-4.5-prompts/releases/download/videos/kl-044.mp4)
+
+#### 프롬프트
+<details><summary>THEME: multi-shot thriller short | gritty realism | restaurant alley and kitchen, 3am | rain, grease, steel | unease turning to dread
+
+CHARACTER (same in every shot): Line cook, mid-forties, heavy build, short greying stubble, red-rimmed eyes, a healing burn on his right forearm. ...</summary>
+
+```text
+THEME: multi-shot thriller short | gritty realism | restaurant alley and kitchen, 3am | rain, grease, steel | unease turning to dread
+
+CHARACTER (same in every shot): Line cook, mid-forties, heavy build, short greying stubble, red-rimmed eyes, a healing burn on his right forearm. Sweat-damp white T-shirt with a stretched collar, grease-stained apron, black phone with a cracked corner. Pores, sweat and uneven skin stay visible.
+
+LOCATIONS: A) Narrow brick alley, overfilled bins, rain-broken puddles, rusted steel door. B) Cramped restaurant kitchen behind that door, dented steel counters, hanging pans, a walk-in cold room at the far end.
+
+LOOK: Sony Venice, Canon K-35 lenses, shallow focus. Alley: hard amber sodium bulb against grey-blue darkness. Kitchen: flickering greenish fluorescent light. Low saturation, deep blacks, visible film grain, natural motion blur.
+
+CAMERA: Eight shots with hard cuts. Handheld, with an extremely subtle, breath-like camera float throughout.
+
+SHOTS:
+[0-4s] Shot 1, alley, tight close-up: Phone light hits his wet face. His chewing stops and his breath catches. Sound: one phone vibration, rain.
+
+[4-9s] Shot 2, alley, over-the-shoulder insert: The phone shows a photo of him standing in this same alley, taken from high above. His thumb trembles beside the image. Sound: rain ticking on the screen.
+
+[9-14s] Shot 3, alley, low-angle wide: He turns and looks up. Across the alley, one window is lit, with a motionless silhouette inside. Sound: rain, a low electrical hum.
+
+[14-18s] Shot 4, window, telephoto close-up: The silhouette raises one hand to the glass. The light cuts out. Sound: a dull switch click.
+
+[18-25s] Shot 5, kitchen, tracking from behind: He backs through the steel door, then hurries past the counters. The room is empty; one pan still burns on the stove. Sound: door slam, shoes on wet tile, roaring flame.
+
+[25-31s] Shot 6, kitchen, side-on medium: He kills the flame and grips the counter, chest heaving. The room goes quiet. The phone vibrates again. Sound: gas cutting off, his breathing, one vibration.
+
+[31-38s] Shot 7, kitchen, close insert tilting up to his face: The phone shows a new photo of his back, taken inside this kitchen. The camera tilts up as the color leaves his face. Sound: the fluorescent light buzzing louder.
+
+[38-45s] Shot 8, kitchen, frontal close-up: He stays frozen, eyes forward. Far behind him, out of focus, the cold room door swings open and pale vapor spills across the floor. He does not turn around. Sound: a heavy latch, a long hinge creak, then silence.
+
+SOUND: No score. No dialogue. Production audio only.
+
+LIMITS: No readable text, no gore, no visible face on the silhouette, no monster reveal, no change to his face, clothing or phone between shots.
+```
+
+</details>
+
+**좋은 점:** Eight timed shots each name their framing, action and sound, so the dread builds while the cook's face and clothes stay the same.
+
+**작성자:** [@Diplomeme](https://x.com/Diplomeme) | **원본 게시물:** [원본 게시물](https://x.com/Diplomeme/status/2138156116571988342)
+
+**[👉 Genspark에서 이 프롬프트 사용하기 →](https://www.genspark.ai/media-studio?mode=video&model=kling%2Fv4.5-preview&prompt=THEME%3A+multi-shot+thriller+short+%7C+gritty+realism+%7C+restaurant+alley+and+kitchen%2C+3am+%7C+rain%2C+grease%2C+steel+%7C+unease+turning+to+dread%0A%0ACHARACTER+%28same+in+every+shot%29%3A+Line+cook%2C+mid-forties%2C+heavy+build%2C+short+greying+stubble%2C+red-rimmed+eyes%2C+a+healing+burn+on+his+right+forearm.+Sweat-damp+white+T-shirt+with+a+stretched+collar%2C+grease-stained+apron%2C+black+phone+with+a+cracked+corner.+Pores%2C+sweat+and+uneven+skin+stay+visible.%0A%0ALOCATIONS%3A+A%29+Narrow+brick+alley%2C+overfilled+bins%2C+rain-broken+puddles%2C+rusted+steel+door.+B%29+Cramped+restaurant+kitchen+behind+that+door%2C+dented+steel+counters%2C+hanging+pans%2C+a+walk-in+cold+room+at+the+far+end.%0A%0ALOOK%3A+Sony+Venice%2C+Canon+K-35+lenses%2C+shallow+focus.+Alley%3A+hard+amber+sodium+bulb+against+grey-blue+darkness.+Kitchen%3A+flickering+greenish+fluorescent+light.+Low+saturation%2C+deep+blacks%2C+visible+film+grain%2C+natural+motion+blur.%0A%0ACAMERA%3A+Eight+shots+with+hard+cuts.+Handheld%2C+with+an+extremely+subtle%2C+breath-like+camera+float+throughout.%0A%0ASHOTS%3A%0A%5B0-4s%5D+Shot+1%2C+alley%2C+tight+close-up%3A+Phone+light+hits+his+wet+face.+His+chewing+stops+and+his+breath+catches.+Sound%3A+one+phone+vibration%2C+rain.%0A%0A%5B4-9s%5D+Shot+2%2C+alley%2C+over-the-shoulder+insert%3A+The+phone+shows+a+photo+of+him+standing+in+this+same+alley%2C+taken+from+high+above.+His+thumb+trembles+beside+the+image.+Sound%3A+rain+ticking+on+the+screen.%0A%0A%5B9-14s%5D+Shot+3%2C+alley%2C+low-angle+wide%3A+He+turns+and+looks+up.+Across+the+alley%2C+one+window+is+lit%2C+with+a+motionless+silhouette+inside.+Sound%3A+rain%2C+a+low+electrical+hum.%0A%0A%5B14-18s%5D+Shot+4%2C+window%2C+telephoto+close-up%3A+The+silhouette+raises+one+hand+to+the+glass.+The+light+cuts+out.+Sound%3A+a+dull+switch+click.%0A%0A%5B18-25s%5D+Shot+5%2C+kitchen%2C+tracking+from+behind%3A+He+backs+through+the+steel+door%2C+then+hurries+past+the+counters.+The+room+is+empty%3B+one+pan+still+burns+on+the+stove.+Sound%3A+door+slam%2C+shoes+on+wet+tile%2C+roaring+flame.%0A%0A%5B25-31s%5D+Shot+6%2C+kitchen%2C+side-on+medium%3A+He+kills+the+flame+and+grips+the+counter%2C+chest+heaving.+The+room+goes+quiet.+The+phone+vibrates+again.+Sound%3A+gas+cutting+off%2C+his+breathing%2C+one+vibration.%0A%0A%5B31-38s%5D+Shot+7%2C+kitchen%2C+close+insert+tilting+up+to+his+face%3A+The+phone+shows+a+new+photo+of+his+back%2C+taken+inside+this+kitchen.+The+camera+tilts+up+as+the+color+leaves+his+face.+Sound%3A+the+fluorescent+light+buzzing+louder.%0A%0A%5B38-45s%5D+Shot+8%2C+kitchen%2C+frontal+close-up%3A+He+stays+frozen%2C+eyes+forward.+Far+behind+him%2C+out+of+focus%2C+the+cold+room+door+swings+open+and+pale+vapor+spills+across+the+floor.+He+does+not+turn+around.+Sound%3A+a+heavy+latch%2C+a+long+hinge+creak%2C+then+silence.%0A%0ASOUND%3A+No+score.+No+dialogue.+Production+audio+only.%0A%0ALIMITS%3A+No+readable+text%2C+no+gore%2C+no+visible+face+on+the+silhouette%2C+no+monster+reveal%2C+no+change+to+his+face%2C+clothing+or+phone+between+shots.&utm_source=github&utm_medium=awesome&utm_campaign=awesome-kling-4.5-prompts&utm_content=kl-044)**
+
+---
+
+### No. 44: Granny versus the chrome dragon at the crosswalk
+
+![animation](https://img.shields.io/badge/-animation-blue)
+
+#### 결과
+<a href="https://github.com/genspark-ai/awesome-kling-4.5-prompts/releases/download/videos/kl-045.mp4"><img src="assets/posters/kl-045.jpg" width="640"></a>
+
+[영상 보기](https://github.com/genspark-ai/awesome-kling-4.5-prompts/releases/download/videos/kl-045.mp4)
+
+#### 프롬프트
+<details><summary>STYLE: modern TV anime, hand-drawn 2D, clean confident linework, bright saturated summer colors, deep blue sky with big white clouds, simple cel shading. Loose expressive sakuga in the action: smear frames, impact frames, thick speed lines, debris and leaves flying. 16:9. No text ...</summary>
+
+```text
+STYLE: modern TV anime, hand-drawn 2D, clean confident linework, bright saturated summer colors, deep blue sky with big white clouds, simple cel shading. Loose expressive sakuga in the action: smear frames, impact frames, thick speed lines, debris and leaves flying. 16:9. No text, no subtitles.
+@GRANNY: tiny elderly Japanese woman, hunched, hair in pink curlers under a hairnet, flowered housecoat, white apron, wooden sandals, pulling a red-and-green tartan shopping trolley, holding a plastic bag with long leeks sticking out.
+@DRAGON: giant mechanical dragon, chrome-silver armored scales, glowing blue eyes, steam vents along its back, huge clawed feet.
+LOCATION: quiet sunny small-town street, zebra crossing, low houses, electric poles and wires, a lamp post on the far sidewalk.
+0.0-2.5s  Low wide shot: @GRANNY stands at the edge of the sidewalk on screen left, trolley beside her. @DRAGON lies coiled across the zebra crossing, its head on screen right. She takes one step onto the crossing; the dragon's head swings down in front of her and snorts a blast of steam that ruffles her curlers.
+2.5-5.0s  Close-up on @GRANNY: she looks up, completely unimpressed, and gives a polite little smile. "ちょっと、どいてくれる？"
+5.0-7.0s  @DRAGON rears up and roars, jaws wide, throat glowing blue, the wind whipping her apron and rattling the trolley. @GRANNY doesn't move, closes her eyes and sighs. "まったく…"
+7.0-10.0s Close-up on the trolley: she taps the handle once. With heavy mechanical clanks the tartan trolley unfolds, panels sliding open, wheels locking into the ground, two thick cannon barrels extending forward, gun ports glowing.
+10.0-12.0s Low angle: @GRANNY braces the cannon trolley with one hand, the bag of leeks still in the other, and fires. Two huge blue-white blasts, impact frame, the recoil slides her sandals back across the asphalt, leeks flapping. @DRAGON is blown backward, rolling across the street and slamming into the lamp post in a cloud of smoke.
+12.0-14.0s Wide shot: the trolley folds back into a normal shopping trolley. @GRANNY calmly walks across the zebra crossing pulling it, giving a tiny bow toward the smoking, twitching dragon. "ありがとね"
+14.0-15.0s @GRANNY keeps walking toward screen right while a small broken gear rolls out from the dragon's mouth and wobbles to a stop. Hold.
+AUDIO: no music. Summer cicadas, steam hissing, a deep metallic roar, trolley rattling, heavy mechanical unfolding clanks, two massive cannon blasts, metal crashing into the lamp post, then cicadas again and the squeak of the trolley wheels.
+```
+
+</details>
+
+**좋은 점:** Named characters with one-line designs plus second-by-second beats keep the joke, the transformation and the blast in order.
+
+**작성자:** [@pabloprompt](https://x.com/pabloprompt) | **원본 게시물:** [원본 게시물](https://x.com/pabloprompt/status/2133164123043348887)
+
+**[👉 Genspark에서 이 프롬프트 사용하기 →](https://www.genspark.ai/media-studio?mode=video&model=kling%2Fv4.5-preview&prompt=STYLE%3A+modern+TV+anime%2C+hand-drawn+2D%2C+clean+confident+linework%2C+bright+saturated+summer+colors%2C+deep+blue+sky+with+big+white+clouds%2C+simple+cel+shading.+Loose+expressive+sakuga+in+the+action%3A+smear+frames%2C+impact+frames%2C+thick+speed+lines%2C+debris+and+leaves+flying.+16%3A9.+No+text%2C+no+subtitles.%0A%40GRANNY%3A+tiny+elderly+Japanese+woman%2C+hunched%2C+hair+in+pink+curlers+under+a+hairnet%2C+flowered+housecoat%2C+white+apron%2C+wooden+sandals%2C+pulling+a+red-and-green+tartan+shopping+trolley%2C+holding+a+plastic+bag+with+long+leeks+sticking+out.%0A%40DRAGON%3A+giant+mechanical+dragon%2C+chrome-silver+armored+scales%2C+glowing+blue+eyes%2C+steam+vents+along+its+back%2C+huge+clawed+feet.%0ALOCATION%3A+quiet+sunny+small-town+street%2C+zebra+crossing%2C+low+houses%2C+electric+poles+and+wires%2C+a+lamp+post+on+the+far+sidewalk.%0A0.0-2.5s++Low+wide+shot%3A+%40GRANNY+stands+at+the+edge+of+the+sidewalk+on+screen+left%2C+trolley+beside+her.+%40DRAGON+lies+coiled+across+the+zebra+crossing%2C+its+head+on+screen+right.+She+takes+one+step+onto+the+crossing%3B+the+dragon%27s+head+swings+down+in+front+of+her+and+snorts+a+blast+of+steam+that+ruffles+her+curlers.%0A2.5-5.0s++Close-up+on+%40GRANNY%3A+she+looks+up%2C+completely+unimpressed%2C+and+gives+a+polite+little+smile.+%22%E3%81%A1%E3%82%87%E3%81%A3%E3%81%A8%E3%80%81%E3%81%A9%E3%81%84%E3%81%A6%E3%81%8F%E3%82%8C%E3%82%8B%EF%BC%9F%22%0A5.0-7.0s++%40DRAGON+rears+up+and+roars%2C+jaws+wide%2C+throat+glowing+blue%2C+the+wind+whipping+her+apron+and+rattling+the+trolley.+%40GRANNY+doesn%27t+move%2C+closes+her+eyes+and+sighs.+%22%E3%81%BE%E3%81%A3%E3%81%9F%E3%81%8F%E2%80%A6%22%0A7.0-10.0s+Close-up+on+the+trolley%3A+she+taps+the+handle+once.+With+heavy+mechanical+clanks+the+tartan+trolley+unfolds%2C+panels+sliding+open%2C+wheels+locking+into+the+ground%2C+two+thick+cannon+barrels+extending+forward%2C+gun+ports+glowing.%0A10.0-12.0s+Low+angle%3A+%40GRANNY+braces+the+cannon+trolley+with+one+hand%2C+the+bag+of+leeks+still+in+the+other%2C+and+fires.+Two+huge+blue-white+blasts%2C+impact+frame%2C+the+recoil+slides+her+sandals+back+across+the+asphalt%2C+leeks+flapping.+%40DRAGON+is+blown+backward%2C+rolling+across+the+street+and+slamming+into+the+lamp+post+in+a+cloud+of+smoke.%0A12.0-14.0s+Wide+shot%3A+the+trolley+folds+back+into+a+normal+shopping+trolley.+%40GRANNY+calmly+walks+across+the+zebra+crossing+pulling+it%2C+giving+a+tiny+bow+toward+the+smoking%2C+twitching+dragon.+%22%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%AD%22%0A14.0-15.0s+%40GRANNY+keeps+walking+toward+screen+right+while+a+small+broken+gear+rolls+out+from+the+dragon%27s+mouth+and+wobbles+to+a+stop.+Hold.%0AAUDIO%3A+no+music.+Summer+cicadas%2C+steam+hissing%2C+a+deep+metallic+roar%2C+trolley+rattling%2C+heavy+mechanical+unfolding+clanks%2C+two+massive+cannon+blasts%2C+metal+crashing+into+the+lamp+post%2C+then+cicadas+again+and+the+squeak+of+the+trolley+wheels.&utm_source=github&utm_medium=awesome&utm_campaign=awesome-kling-4.5-prompts&utm_content=kl-045)**
 
 ---
 
