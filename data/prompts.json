@@ -655,5 +655,35 @@
   "source_video_url": "https://video.twimg.com/amplify_video/2133163632712105984/vid/avc1/1888x1072/7hh7UZWlz0Hszo02.mp4?tag=29",
   "local_poster": "assets/posters/kl-045.jpg",
   "source_thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133163632712105984/img/94pjjvDnBLxCf2Ip.jpg"
+ },
+ {
+  "id": "kl-046",
+  "title": "The Ride: sandboarding a moving desert convoy in gouache",
+  "category": "action",
+  "prompt": "30-second animated extreme sports short — THE RIDE, 16:9. A fearless young sandboarder treats a working desert convoy like his favorite downhill run. SSX Tricky exuberance, fisheye skate cinematography and immense desert scale.\n\nFIRST FRAME — @Image1\n\nImmediately cut full-screen to the landscape reference. Match its outfit, board and palette. Additional portraits guide facial identity only. One rider. No panels.\n\nVISUAL STYLE — PAINT EVERY FRAME\n\nBoxy gouache painting. Broad square brush marks, opaque angular planes of color, broken dry edges catching the tooth of paper. Loose brushwork even on mechanical details. Bleached ivory sky, apricot dunes, charcoal shadows. Hot orange engines and sparks. Sand lifts in thick ochre ribbons tearing into cream flecks. Fast foreground passes stretch into directional paint smears. No glossy CGI or photorealism.\n\nRIDER AND CAMERA\n\nDark curls, layered technical suit, weathered scarf and torn cloak. One battered metal sandboard with twin cylindrical boosters. Shoulders initiate turns, hips drive the edge, knees absorb impact. Cloth snaps a beat behind him.\n\nFilm like another rider chasing inches away. Let him outrun the lens. Alternate fisheye pursuit with planted cameras he nearly clips. Cut on contact.\n\n0–3.5 SECONDS — CHASE THE BOARD\n\nHe flings the board over a cliff and leaps after it. Camera shoots above his shoulder and pitches straight down. Brief weightlessness. Accelerate violently with him. He stamps both boots onto the falling board and compresses against the steep dune.\n\n3.5–6 SECONDS — IGNITION AND SAND WIPE\n\nBoth turbines ignite instantly on contact. He rockets away, carving toward a ground-level camera. A curling sheet of painted sand completely obscures the lens. Hide the cut inside the moving pigment.\n\n6–10 SECONDS — WALLRIDE TO RAIL\n\nHe rides onto a moving vehicle's vertical flank, sparks scattering underneath. He pops sideways onto a roof rail. Camera mounted directly ahead catches him sliding toward us.\n\n10–14 SECONDS — MOVING HANDPLANT\n\nHe launches toward another vehicle. One palm catches its roof edge. Hips vault overhead, board swinging above him. Brief inverted silhouette. He pushes away and rides back onto the sand.\n\n14–17 SECONDS — CLOSE CALL\n\nA low-flying aircraft crosses his path. He flashes past its cockpit before ducking beneath another moving vehicle. Darkness. Explosive sunlight.\n\n17–21 SECONDS — SURF THE DESERT\n\nA massive sand wave rises alongside him. He carves into the curling wall. Follow behind his heels inside the amber barrel. The opening shrinks ahead.\n\n21–23 SECONDS — THE LIP\n\nHe compresses, fires both boosters and launches through the collapsing crest. Engines cut.\n\n23–27 SECONDS — SIGNATURE TRICK\n\nUninterrupted side-tracking shot. Corked backflip. Both boots release. He grabs the board and swings it overhead. Stretch time at the apex as a colossal desert creature breaches beneath him. Recover the board and spot the landing.\n\n27–30 SECONDS — STOMP AND SPRAY\n\nSnap to full speed. Aggressive fisheye landing. He slashes across the lens, repeating the opening sand wipe. Smash to black.\n\nSOUND AND EDITING\n\nTwin ignition, rail chatter, rushing sand, mechanical wingbeats. Silence at the apex. Heavy landing impact. Effects only. No music, dialogue, text or HUD.",
+  "author": "@hellorob",
+  "source_url": "https://x.com/hellorob/status/2133818462610858194",
+  "why": "The prompt describes the paint itself, from square brush marks to dry edges, so a fast stunt run still looks hand painted. The author cut two generations together.",
+  "featured": false,
+  "generated_by_genspark": false,
+  "video_url": "https://github.com/genspark-ai/awesome-kling-4.5-prompts/releases/download/videos/kl-046.mp4",
+  "source_video_url": "https://video.twimg.com/amplify_video/2133816261398216704/vid/avc1/1920x1080/3Wg22yIaqR3sj4q0.mp4?tag=29",
+  "local_poster": "assets/posters/kl-046.jpg",
+  "source_thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133816261398216704/img/Vn1alvcci4tQbDuw.jpg"
+ },
+ {
+  "id": "kl-047",
+  "title": "Violet against emerald: a rooftop duel under a red moon",
+  "category": "animation",
+  "prompt": "Create a spectacular 40-second cinematic 2D anime action sequence featuring two beautiful adult female warriors battling across the rooftops of a futuristic neon-lit city at midnight.\n\nThe first warrior has long midnight-black hair, violet eyes, a fitted purple-and-black combat jacket, high-waisted trousers, elegant armored boots and a glowing violet sword.\n\nThe second warrior has short platinum-blonde hair, emerald eyes, a stylish emerald-and-gold battle outfit, fitted trousers, metallic shoulder armor and twin glowing blades. Both wear bold, attractive yet decent outfits.\n\n0–8s: Under a crimson moon, the two warriors face each other on a rain-soaked rooftop before suddenly charging forward.\n\n8–18s: An intense sword fight unfolds with rapid blade clashes, acrobatic jumps, defensive movements and brilliant sparks reflecting against wet surfaces.\n\n18–28s: The battle continues across neighboring rooftops, through illuminated billboards and narrow elevated bridges, with dynamic tracking shots.\n\n28–36s: The warriors unleash powerful violet and emerald energy attacks, creating a spectacular shockwave above the city.\n\n36–40s: Both land on opposite rooftops. The blonde warrior's blades shatter, and she gracefully accepts defeat as the rain begins to settle.\n\nPremium hand-drawn anime animation, fluid combat choreography, stunning character designs, neon reflections, dramatic camera angles, expressive faces, original electronic orchestral music and synchronized sound effects.\n\nFINAL LOCK: Exactly two consistent original adult female warriors, bold but modest outfits, no cleavage, blood, gore, logos or existing anime IP.\n\n40 seconds, 1080p, 16:9.",
+  "author": "@john_my07",
+  "source_url": "https://x.com/john_my07/status/2137556176825180309",
+  "why": "Two fighters with clearly separate colors and five timed beats keep a fast sword fight easy to follow.",
+  "featured": false,
+  "generated_by_genspark": false,
+  "video_url": "https://github.com/genspark-ai/awesome-kling-4.5-prompts/releases/download/videos/kl-047.mp4",
+  "source_video_url": "https://video.twimg.com/amplify_video/2137556026199257088/vid/avc1/1920x1080/iLJA1HhvZytAR_iF.mp4?tag=29",
+  "local_poster": "assets/posters/kl-047.jpg",
+  "source_thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2137556026199257088/img/IQi3DvwaQ1seR6ds.jpg"
  }
 ]
