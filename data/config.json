@@ -3,11 +3,7 @@
  "repo": "awesome-kling-4.5-prompts",
  "model": "Kling 4.5 Preview",
  "hero": "assets/hero-launch.jpg",
- "link_base": "https://www.genspark.ai/media-studio",
- "link_params": {
-  "mode": "video",
-  "model": "kling/v4.5-preview"
- },
+ "link_base": "https://www.genspark.ai/tools/kling-4-5-prompts",
  "about": {
   "en": [
    "Kling AI's preview of its 4.5 video model, open to Kling subscribers since December 14, 2026.",
@@ -41,6 +37,5 @@
    "480p 초안으로 먼저 확인한 뒤 같은 테이크를 1080p로 렌더링할 수 있습니다. 화면 비율은 21:9, 16:9, 4:3, 1:1, 3:4, 9:16.",
    "지금 Genspark Media Studio에서 사용할 수 있습니다."
   ]
- },
- "model_id": "kling/v4.5-preview"
+ }
 }
